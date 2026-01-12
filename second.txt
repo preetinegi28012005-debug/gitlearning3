@@ -1,3 +1,4 @@
 About Java
 Java is a platform independent
 Java is a Object oriented programing language
+It developed by James Gosling
