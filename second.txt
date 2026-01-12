@@ -1,1 +1,2 @@
 About Java
+Java is a platform independent
